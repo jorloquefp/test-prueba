@@ -1,0 +1,14 @@
+3 repositorios:
+negocio
+tareas
+colegio
+
+3 frameworks:
+React
+Angular
+Vue.js
+
+3 lenguajes:
+Java
+Python
+PHP
